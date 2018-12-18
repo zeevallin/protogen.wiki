@@ -1,0 +1,1 @@
+The protogen configuration language is used in the `.protogen` file.
